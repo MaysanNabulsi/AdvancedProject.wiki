@@ -54,7 +54,7 @@ The API provides the following endpoints to interact with the job board platform
 
 ### Job Search Functionality <a name="job-search-functionality"></a>
 
-- **GET /jobs/{:title}/{:location}**: Searches for job listings based on specified filters, such as job title, location.
+- **GET /jobs/{title}/{location}**: Searches for job listings based on specified filters, such as job title, location.
 
 ### Application Submission <a name="application-submission"></a>
 
